@@ -1,52 +1,52 @@
 ﻿league,name,short_name,country,tactical_profile,preferred_formation,matches_total,wins,draws,losses,win_pct,avg_goals_scored,avg_goals_conceded,avg_possession,clean_sheet_pct,btts_pct,over_25_pct
-argentina_primera_division_2026,Alejandro Schiapparelli,A. Schiapparelli,Argentina,defensive,4-2-3-1,32,6,10,16,18.8,0.56,1.06,44.38,34.4,25.0,21.9
-argentina_primera_division_2026,Alexander Medina,A. Medina,Uruguay,balanced,4-2-3-1,103,40,33,30,38.8,1.21,0.99,53.62,35.9,46.6,35.9
-argentina_primera_division_2026,Alfredo Berti,A. Berti,Argentina,balanced,4-3-1-2,85,36,29,20,42.4,1.34,1.08,45.63,30.6,57.6,45.9
+argentina_primera_division_2026,Alejandro Schiapparelli,A. Schiapparelli,Argentina,defensive,4-2-3-1,34,7,11,16,20.6,0.59,1.0,44.22,38.2,23.5,20.6
+argentina_primera_division_2026,Alexander Medina,A. Medina,Uruguay,balanced,4-2-3-1,111,44,34,33,39.6,1.23,0.97,53.1,36.0,45.0,36.0
+argentina_primera_division_2026,Alfredo Berti,A. Berti,Argentina,balanced,4-3-1-2,93,40,31,22,43.0,1.31,1.05,45.42,32.3,54.8,41.9
 argentina_primera_division_2026,Ariel Gustavo Pereyra,A. G. Pereyra,Argentina,balanced,4-2-3-1,21,9,2,10,42.9,1.05,1.24,49.79,28.6,38.1,47.6
-argentina_primera_division_2026,Ariel Pereyra,A. Pereyra,Argentina,balanced,4-2-3-1,61,26,13,22,42.6,1.03,1.03,42.69,34.4,39.3,36.1
+argentina_primera_division_2026,Ariel Pereyra,A. Pereyra,Argentina,balanced,4-2-3-1,70,29,17,24,41.4,1.04,0.97,43.66,35.7,38.6,34.3
 argentina_primera_division_2026,Carlos Matheu,C. Matheu,Argentina,attacking,4-2-3-1,3,3,0,0,100.0,2.33,0.67,54.0,33.3,66.7,66.7
-argentina_primera_division_2026,Damián Ayude,D. Ayude,Argentina,balanced,5-3-2,79,28,30,21,35.4,1.03,1.01,45.47,32.9,48.1,32.9
-argentina_primera_division_2026,Dario Franco,D. Franco,Argentina,balanced,4-2-3-1,33,11,8,14,33.3,1.0,1.27,47.12,27.3,45.5,39.4
+argentina_primera_division_2026,Damián Ayude,D. Ayude,Argentina,balanced,5-3-2,86,30,32,24,34.9,1.03,1.05,45.09,32.6,48.8,34.9
+argentina_primera_division_2026,Dario Franco,D. Franco,Argentina,defensive,4-2-3-1,34,11,9,14,32.4,0.97,1.24,47.12,29.4,44.1,38.2
 argentina_primera_division_2026,Diego Dabove,D. Dabove,Argentina,balanced,4-4-2,74,23,26,25,31.1,1.01,0.92,45.8,33.8,45.9,32.4
-argentina_primera_division_2026,Diego Flores,D. Flores,Argentina,balanced,3-4-3,77,28,19,30,36.4,1.06,1.17,48.46,36.4,40.3,39.0
-argentina_primera_division_2026,Diego Hernán Martínez,D. H. Martínez,Argentina,balanced,4-2-3-1,91,35,29,27,38.5,1.03,0.88,52.44,45.1,36.3,28.6
+argentina_primera_division_2026,Diego Flores,D. Flores,Argentina,balanced,3-4-2-1,85,31,21,33,36.5,1.07,1.15,48.02,34.1,42.4,38.8
+argentina_primera_division_2026,Diego Hernán Martínez,D. H. Martínez,Argentina,balanced,4-2-3-1,98,38,30,30,38.8,1.05,0.89,52.82,42.9,36.7,29.6
 argentina_primera_division_2026,Eduardo Coudet,E. Coudet,Argentina,balanced,4-2-3-1,50,20,11,19,40.0,1.22,1.0,62.64,34.0,42.0,34.0
-argentina_primera_division_2026,Facundo Sava,F. Sava,Argentina,defensive,4-4-2,74,20,23,31,27.0,0.88,1.22,43.54,25.7,45.9,31.1
-argentina_primera_division_2026,Frank Kudelka,F. Kudelka,Argentina,defensive,4-2-3-1,75,18,25,32,24.0,0.91,1.31,45.56,24.0,46.7,33.3
+argentina_primera_division_2026,Facundo Sava,F. Sava,Argentina,defensive,4-4-2,80,22,24,34,27.5,0.88,1.24,43.48,26.2,46.2,31.2
+argentina_primera_division_2026,Frank Kudelka,F. Kudelka,Argentina,defensive,4-2-3-1,80,20,26,34,25.0,0.93,1.34,45.59,23.8,46.2,35.0
 argentina_primera_division_2026,Guillermo Duro,G. Duro,Argentina,defensive,5-3-2,48,14,19,15,29.2,0.85,0.92,33.1,41.7,33.3,25.0
 argentina_primera_division_2026,Guillermo Duro,G. Duro,Argentina,defensive,5-3-2,16,1,6,9,6.2,0.31,0.94,38.81,31.2,18.8,12.5
-argentina_primera_division_2026,Guillermo Schelotto,G. Schelotto,Argentina,balanced,4-2-3-1,87,32,31,24,36.8,1.06,0.91,54.25,39.1,39.1,31.0
-argentina_primera_division_2026,Gustavo Benítez,G. Benítez,Argentina,defensive,5-3-2,19,3,12,4,15.8,0.84,0.74,48.0,52.6,47.4,26.3
+argentina_primera_division_2026,Guillermo Schelotto,G. Schelotto,Argentina,balanced,4-2-3-1,95,37,33,25,38.9,1.08,0.88,54.43,41.1,37.9,30.5
+argentina_primera_division_2026,Gustavo Benítez,G. Benítez,Argentina,defensive,4-4-2,26,5,17,4,19.2,0.92,0.77,38.0,50.0,50.0,23.1
 argentina_primera_division_2026,Gustavo Quinteros,G. Quinteros,Bolivia,balanced,4-2-3-1,29,11,9,9,37.9,1.24,1.0,53.67,37.9,44.8,31.0
 argentina_primera_division_2026,Israel Damonte,I. Damonte,Argentina,defensive,4-4-2,33,5,10,18,15.2,0.67,1.24,41.93,24.2,36.4,21.2
-argentina_primera_division_2026,Jadson Viera,J. Viera,Brazil,balanced,4-3-3,58,28,16,14,48.3,1.41,0.88,49.14,39.7,44.8,41.4
+argentina_primera_division_2026,Jadson Viera,J. Viera,Brazil,balanced,4-3-3,66,30,21,15,45.5,1.38,0.91,50.65,39.4,45.5,39.4
 argentina_primera_division_2026,Jadson Viera,J. Viera,,defensive,4-2-3-1,3,1,1,1,33.3,0.67,0.67,54.33,33.3,33.3,0.0
-argentina_primera_division_2026,Javier Esteban Sanguinetti,J. E. Sanguinetti,Argentina,defensive,4-2-3-1,29,6,6,17,20.7,0.93,1.62,45.25,24.1,41.4,48.3
-argentina_primera_division_2026,Jorge Almiron,J. Almiron,Argentina,defensive,4-2-3-1,90,46,26,18,51.1,1.24,0.73,56.8,42.2,43.3,38.9
+argentina_primera_division_2026,Javier Esteban Sanguinetti,J. E. Sanguinetti,Argentina,balanced,4-2-3-1,32,8,6,18,25.0,1.03,1.56,43.9,25.0,40.6,50.0
+argentina_primera_division_2026,Jorge Almiron,J. Almiron,Argentina,defensive,4-2-3-1,96,48,28,20,50.0,1.26,0.77,57.05,41.7,42.7,40.6
 argentina_primera_division_2026,Jorge Sampaoli,J. Sampaoli,Argentina,defensive,4-2-3-1,37,12,12,13,32.4,0.84,0.97,53.61,40.5,35.1,35.1
-argentina_primera_division_2026,Juan Carlos Blengio,J. C. Blengio,Argentina,defensive,4-2-3-1,14,7,4,3,50.0,1.0,0.64,51.5,64.3,14.3,28.6
-argentina_primera_division_2026,Juan Carlos Roldán,J. C. Roldán,Argentina,defensive,4-4-2,11,3,4,4,27.3,0.91,1.0,40.0,27.3,36.4,18.2
-argentina_primera_division_2026,Juan Pablo Vojvoda,J. P. Vojvoda,Argentina,balanced,4-3-3,65,28,18,19,43.1,1.23,1.02,55.27,43.1,46.2,44.6
-argentina_primera_division_2026,Julio Cesar Falcioni,J. C. Falcioni,Argentina,balanced,4-1-4-1,77,23,17,37,29.9,1.04,1.21,43.12,31.2,46.8,45.5
-argentina_primera_division_2026,Julio Vaccari,J. Vaccari,Argentina,balanced,4-2-3-1,83,28,28,27,33.7,1.12,1.14,51.93,30.1,53.0,41.0
-argentina_primera_division_2026,Leonardo Carol Madelon,L. C. Madelon,Argentina,balanced,4-4-2,85,27,24,34,31.8,1.13,1.18,49.32,28.2,47.1,42.4
-argentina_primera_division_2026,Leonardo Ponzio,L. Ponzio,Argentina,balanced,4-3-3,56,28,22,6,50.0,1.54,0.73,62.31,48.2,44.6,42.9
+argentina_primera_division_2026,Juan Carlos Blengio,J. C. Blengio,Argentina,defensive,4-2-3-1,20,9,6,5,45.0,1.0,0.65,52.67,55.0,20.0,20.0
+argentina_primera_division_2026,Juan Carlos Roldán,J. C. Roldán,Argentina,balanced,4-4-2,17,7,6,4,41.2,1.29,1.0,40.0,23.5,52.9,35.3
+argentina_primera_division_2026,Juan Pablo Vojvoda,J. P. Vojvoda,Argentina,balanced,4-3-3,73,31,19,23,42.5,1.23,1.07,55.02,41.1,46.6,45.2
+argentina_primera_division_2026,Julio Cesar Falcioni,J. C. Falcioni,Argentina,balanced,4-1-4-1,86,27,20,39,31.4,1.1,1.21,42.66,32.6,47.7,46.5
+argentina_primera_division_2026,Julio Vaccari,J. Vaccari,Argentina,balanced,4-2-3-1,88,29,29,30,33.0,1.09,1.16,51.93,29.5,52.3,40.9
+argentina_primera_division_2026,Leonardo Carol Madelon,L. C. Madelon,Argentina,balanced,4-4-2,91,29,25,37,31.9,1.12,1.18,49.18,27.5,46.2,40.7
+argentina_primera_division_2026,Leonardo Ponzio,L. Ponzio,Argentina,defensive,4-3-3,65,33,24,8,50.8,1.48,0.72,64.19,49.2,43.1,40.0
 argentina_primera_division_2026,Lucas Pusineri,L. Pusineri,Argentina,defensive,5-3-2,14,5,2,7,35.7,0.79,1.36,42.21,42.9,21.4,28.6
 argentina_primera_division_2026,Mariano Felices,M. Felices,Argentina,,,0,0,0,0,,,,,,,
-argentina_primera_division_2026,Martin Palermo,M. Palermo,Argentina,defensive,4-2-3-1,64,22,22,20,34.4,0.83,0.88,52.38,35.9,40.6,26.6
-argentina_primera_division_2026,Mauricio Pellegrino,M. Pellegrino,Argentina,balanced,4-2-3-1,101,40,34,27,39.6,1.0,0.84,50.16,45.5,33.7,27.7
+argentina_primera_division_2026,Martin Palermo,M. Palermo,Argentina,defensive,4-2-3-1,73,25,27,21,34.2,0.84,0.85,52.77,37.0,42.5,24.7
+argentina_primera_division_2026,Mauricio Pellegrino,M. Pellegrino,Argentina,balanced,4-2-3-1,109,41,38,30,37.6,1.0,0.87,50.46,44.0,35.8,29.4
 argentina_primera_division_2026,Nestor Gorosito,N. Gorosito,Argentina,defensive,4-2-3-1,36,11,13,12,30.6,0.78,0.86,49.24,47.2,33.3,19.4
 argentina_primera_division_2026,Nicolas Diez,N. Diez,Argentina,balanced,4-3-3,14,8,5,1,57.1,1.5,0.64,63.77,57.1,42.9,28.6
-argentina_primera_division_2026,Nicolás Diez,N. Diez,Argentina,balanced,4-3-3,71,33,17,21,46.5,1.14,0.83,60.86,39.4,40.8,35.2
-argentina_primera_division_2026,Omar De Felippe,O. D. Felippe,Argentina,defensive,4-2-3-1,46,11,14,21,23.9,0.85,1.07,53.11,37.0,43.5,37.0
-argentina_primera_division_2026,Pablo de Muner,P. Muner,Argentina,defensive,4-2-3-1,51,10,24,17,19.6,0.86,1.12,59.75,35.3,43.1,31.4
-argentina_primera_division_2026,Pedro Troglio,P. Troglio,Argentina,defensive,4-4-2,75,18,21,36,24.0,0.96,1.35,41.77,18.7,56.0,44.0
-argentina_primera_division_2026,Ricardo Zielinski,R. Zielinski,Argentina,balanced,4-2-3-1,80,25,33,22,31.2,1.01,1.0,51.51,38.8,45.0,36.2
-argentina_primera_division_2026,Rodolfo Arruabarrena,R. Arruabarrena,Argentina,defensive,4-3-3,95,52,26,17,54.7,1.41,0.68,58.24,49.5,38.9,34.7
-argentina_primera_division_2026,Ruben Dario Forestello,R. D. Forestello,Argentina,defensive,3-1-4-2,33,3,6,24,9.1,0.45,1.42,46.09,21.2,33.3,36.4
-argentina_primera_division_2026,Ruben Dario Insua,R. D. Insua,Argentina,defensive,3-4-1-2,52,15,19,18,28.8,0.69,0.92,39.07,38.5,34.6,23.1
+argentina_primera_division_2026,Nicolás Diez,N. Diez,Argentina,balanced,4-3-3,76,34,20,22,44.7,1.12,0.8,60.86,40.8,39.5,34.2
+argentina_primera_division_2026,Omar De Felippe,O. D. Felippe,Argentina,defensive,4-2-3-1,51,14,15,22,27.5,0.9,1.06,54.4,39.2,41.2,37.3
+argentina_primera_division_2026,Pablo de Muner,P. Muner,Argentina,defensive,4-2-3-1,57,11,27,19,19.3,0.86,1.12,59.75,33.3,45.6,29.8
+argentina_primera_division_2026,Pedro Troglio,P. Troglio,Argentina,balanced,4-4-2,84,21,24,39,25.0,1.0,1.33,42.52,20.2,56.0,45.2
+argentina_primera_division_2026,Ricardo Zielinski,R. Zielinski,Argentina,balanced,4-2-3-1,86,28,35,23,32.6,1.08,1.0,51.7,38.4,45.3,37.2
+argentina_primera_division_2026,Rodolfo Arruabarrena,R. Arruabarrena,Argentina,defensive,4-3-3,105,58,27,20,55.2,1.41,0.69,59.08,50.5,37.1,34.3
+argentina_primera_division_2026,Ruben Dario Forestello,R. D. Forestello,Argentina,defensive,3-1-4-2,34,3,7,24,8.8,0.44,1.38,46.09,23.5,32.4,35.3
+argentina_primera_division_2026,Ruben Dario Insua,R. D. Insua,Argentina,defensive,3-4-1-2,58,18,21,19,31.0,0.79,0.9,40.94,37.9,36.2,25.9
 argentina_primera_division_2026,Sebastian Ariel Romero,S. A. Romero,,balanced,3-4-2-1,8,3,0,5,37.5,1.62,1.38,,25.0,37.5,50.0
 argentina_primera_division_2026,Sebastian Enrique Dominguez,S. E. Dominguez,Argentina,balanced,4-2-3-1,62,17,21,24,27.4,1.0,1.16,47.14,29.0,45.2,41.9
-argentina_primera_division_2026,Sebastián Romero,S. Romero,Argentina,balanced,3-4-2-1,42,23,5,14,54.8,1.57,1.05,56.86,33.3,50.0,47.6
+argentina_primera_division_2026,Sebastián Romero,S. Romero,Argentina,balanced,3-4-2-1,53,28,6,19,52.8,1.53,1.06,52.67,30.2,49.1,45.3
 argentina_primera_division_2026,Walter Adrian Zunino,W. A. Zunino,Argentina,defensive,4-2-3-1,25,6,9,10,24.0,0.84,1.2,50.0,28.0,44.0,36.0
 argentina_primera_division_2026,Walter Perazzo,W. Perazzo,Argentina,,,0,0,0,0,,,,,,,
