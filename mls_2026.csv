@@ -1,45 +1,46 @@
 ﻿league,name,short_name,country,tactical_profile,preferred_formation,matches_total,wins,draws,losses,win_pct,avg_goals_scored,avg_goals_conceded,avg_possession,clean_sheet_pct,btts_pct,over_25_pct
 mls_2026,Alastair Harris,A. Harris,,attacking,4-2-3-1,9,3,1,5,33.3,1.78,1.78,54.56,22.2,66.7,66.7
-mls_2026,Ben Olsen,B. Olsen,USA,balanced,4-2-3-1,84,31,23,30,36.9,1.33,1.43,49.23,32.1,53.6,51.2
-mls_2026,B.J. Callaghan,B.J. Callaghan,USA,attacking,4-2-3-1,80,43,15,22,53.8,1.8,1.12,52.58,36.2,51.2,60.0
+mls_2026,Ben Olsen,B. Olsen,USA,balanced,4-2-3-1,96,36,27,33,37.5,1.4,1.44,49.25,31.2,55.2,52.1
+mls_2026,B.J. Callaghan,B.J. Callaghan,USA,balanced,4-2-3-1,92,45,16,31,48.9,1.64,1.24,52.58,33.7,50.0,60.9
 mls_2026,Bradley Carnell,B. Carnell,South Africa,balanced,4-4-2,52,22,11,19,42.3,1.54,1.31,47.58,32.7,48.1,53.8
-mls_2026,Brian Schmetzer,B. Schmetzer,USA,balanced,4-2-3-1,84,35,27,22,41.7,1.55,1.26,52.88,29.8,54.8,51.2
-mls_2026,Bruce Arena,B. Arena,USA,balanced,4-2-3-1,78,27,19,32,34.6,1.65,1.73,49.44,15.4,74.4,67.9
-mls_2026,Cameron Knowles,C. Knowles,New Zealand,balanced,5-4-1,82,32,26,24,39.0,1.63,1.41,42.36,26.8,63.4,61.0
-mls_2026,Davy Arnaud,D. Arnaud,USA,balanced,3-4-3,40,11,10,19,27.5,1.3,1.75,48.65,15.0,70.0,67.5
-mls_2026,Dean Smith,D. Smith,England,attacking,4-2-3-1,84,41,15,28,48.8,1.7,1.36,46.89,31.0,56.0,60.7
-mls_2026,Eric Quill,E. Quill,USA,balanced,3-4-2-1,79,30,25,24,38.0,1.65,1.56,41.81,21.5,63.3,62.0
-mls_2026,Gerardo Martino,G. Martino,Argentina,balanced,4-3-3,80,18,23,39,22.5,1.24,1.77,50.51,10.0,65.0,61.3
-mls_2026,Gregg Berhalter,G. Berhalter,USA,attacking,4-3-3,81,34,17,30,42.0,1.81,1.7,50.86,17.3,71.6,75.3
-mls_2026,Greg Vanney,G. Vanney,USA,balanced,4-2-3-1,83,30,20,33,36.1,1.66,1.71,51.32,14.5,71.1,69.9
+mls_2026,Brian Schmetzer,B. Schmetzer,USA,balanced,4-2-3-1,95,42,28,25,44.2,1.56,1.25,52.88,30.5,53.7,51.6
+mls_2026,Bruce Arena,B. Arena,USA,balanced,4-2-3-1,91,30,19,42,33.0,1.58,1.8,49.29,15.4,71.4,67.0
+mls_2026,Cameron Knowles,C. Knowles,New Zealand,balanced,5-3-2,95,35,28,32,36.8,1.62,1.49,42.36,24.2,65.3,61.1
+mls_2026,Davy Arnaud,D. Arnaud,USA,balanced,3-4-3,51,14,12,25,27.5,1.22,1.73,48.65,15.7,64.7,60.8
+mls_2026,Dean Smith,D. Smith,England,balanced,4-2-3-1,96,46,19,31,47.9,1.69,1.33,47.0,29.2,57.3,59.4
+mls_2026,Eric Quill,E. Quill,USA,balanced,3-4-2-1,93,36,27,30,38.7,1.69,1.58,41.96,20.4,63.4,60.2
+mls_2026,Gerardo Martino,G. Martino,Argentina,balanced,4-3-3,92,22,26,44,23.9,1.25,1.76,50.51,10.9,65.2,60.9
+mls_2026,Gregg Berhalter,G. Berhalter,USA,attacking,4-3-3,92,38,19,35,41.3,1.79,1.72,50.86,17.4,71.7,75.0
+mls_2026,Greg Vanney,G. Vanney,USA,attacking,4-2-3-1,94,38,20,36,40.4,1.7,1.65,51.32,17.0,69.1,69.1
 mls_2026,Guillermo Angel Hoyos,G. A. Hoyos,Argentina,attacking,4-4-2,65,36,17,12,55.4,2.49,1.63,56.34,18.5,75.4,80.0
-mls_2026,Henrik Rydstrom,H. Rydstrom,Sweden,balanced,4-3-3,63,33,18,12,52.4,1.59,0.92,59.41,38.1,49.2,42.9
+mls_2026,Henrik Rydstrom,H. Rydstrom,Sweden,balanced,4-3-3,72,38,21,13,52.8,1.64,0.88,59.41,41.7,45.8,44.4
 mls_2026,Jack Cassidy,J. Cassidy,England,attacking,4-1-4-1,3,2,1,0,66.7,3.0,1.33,58.67,0.0,100.0,100.0
-mls_2026,Jesper Sorensen,J. Sorensen,Denmark,attacking,4-2-3-1,89,44,21,24,49.4,1.91,1.1,54.6,37.1,51.7,59.6
-mls_2026,Kily Gonzalez,K. Gonzalez,Argentina,attacking,4-3-3,22,10,6,6,45.5,1.95,1.5,55.33,13.6,72.7,72.7
-mls_2026,Laurent Courtois,L. Courtois,France,attacking,3-4-3,66,27,15,24,40.9,1.76,1.53,55.93,22.7,66.7,68.2
+mls_2026,Jesper Sorensen,J. Sorensen,Denmark,attacking,4-2-3-1,100,51,22,27,51.0,1.96,1.17,54.68,34.0,55.0,61.0
+mls_2026,Juan Guerra,J. Guerra,Venezuela,,,0,0,0,0,,,,,,,
+mls_2026,Kily Gonzalez,K. Gonzalez,Argentina,attacking,4-3-3,32,18,7,7,56.2,2.06,1.53,55.33,12.5,78.1,78.1
+mls_2026,Laurent Courtois,L. Courtois,France,attacking,3-4-3,78,35,16,27,44.9,1.9,1.46,55.89,24.4,66.7,69.2
 mls_2026,Marc Dos Santos,M. D. Santos,Canada,attacking,4-3-3,65,30,18,17,46.2,1.78,1.14,49.77,38.5,49.2,55.4
-mls_2026,Marko Mitrovic,M. Mitrovic,Serbia,balanced,4-2-3-1,79,29,15,35,36.7,1.39,1.57,50.26,22.8,55.7,62.0
-mls_2026,Marti Cifuentes,M. Cifuentes,Spain,balanced,4-3-3,27,8,9,10,29.6,1.59,1.81,50.42,11.1,70.4,66.7
-mls_2026,Martin Manuel Perelman,M. M. Perelman,Argentina,,,0,0,0,0,,,,,,,
-mls_2026,Martín Perelman,M. Perelman,Argentina,attacking,4-4-2,81,33,20,28,40.7,1.79,1.8,48.72,21.0,70.4,70.4
-mls_2026,Matt Wells,M. Wells,England,balanced,4-2-3-1,69,22,15,32,31.9,1.23,1.67,49.85,24.6,50.7,55.1
-mls_2026,Michael Bradley,M. Bradley,USA,balanced,4-3-3,81,29,16,36,35.8,1.43,1.59,51.39,24.7,58.0,55.6
-mls_2026,Michael Bradley,M. Bradley,USA,,,0,0,0,0,,,,,,,
+mls_2026,Marko Mitrovic,M. Mitrovic,Serbia,balanced,4-2-3-1,93,37,16,40,39.8,1.43,1.6,50.33,21.5,58.1,63.4
+mls_2026,Marti Cifuentes,M. Cifuentes,Spain,attacking,4-3-3,38,14,12,12,36.8,1.79,1.71,50.42,18.4,68.4,68.4
+mls_2026,Martin Manuel Perelman,M. M. Perelman,Argentina,attacking,4-4-2,11,6,2,3,54.5,2.45,1.36,48.0,27.3,63.6,81.8
+mls_2026,Martín Perelman,M. Perelman,Argentina,attacking,4-4-2,83,34,20,29,41.0,1.78,1.8,48.72,21.7,68.7,71.1
+mls_2026,Matt Wells,M. Wells,England,balanced,4-2-3-1,80,29,16,35,36.2,1.38,1.64,49.85,23.8,53.8,58.8
+mls_2026,Michael Bradley,M. Bradley,USA,balanced,4-3-3,82,28,18,36,34.1,1.43,1.6,51.39,23.2,58.5,54.9
+mls_2026,Michael Bradley,M. Bradley,USA,balanced,4-4-2,12,4,5,3,33.3,1.25,1.08,63.0,41.7,50.0,50.0
 mls_2026,Mikey Varas,M. Varas,USA,attacking,4-3-3,74,31,18,25,41.9,1.78,1.51,60.79,28.4,58.1,64.9
 mls_2026,Nico Estévez,N. Estévez,Spain,balanced,4-4-2,38,13,9,16,34.2,1.11,1.5,47.84,23.7,55.3,50.0
-mls_2026,Oscar Pareja,O. Pareja,Colombia,balanced,5-4-1,9,3,2,4,33.3,1.33,2.22,50.0,0.0,66.7,77.8
-mls_2026,Pablo Mastroeni,P. Mastroeni,USA,balanced,4-2-3-1,82,29,17,36,35.4,1.34,1.49,50.33,17.1,62.2,57.3
-mls_2026,Pascal Jansen,P. Jansen,Netherlands,balanced,4-2-3-1,84,34,21,29,40.5,1.45,1.33,53.92,22.6,58.3,51.2
-mls_2026,Pat Noonan,P. Noonan,USA,balanced,3-4-1-2,87,41,18,28,47.1,1.63,1.67,48.96,24.1,59.8,62.1
-mls_2026,Philippe Eullaffroy,P. Eullaffroy,France,balanced,4-2-3-1,73,15,19,39,20.5,1.1,1.84,48.24,13.7,53.4,53.4
+mls_2026,Oscar Pareja,O. Pareja,Colombia,balanced,3-4-2-1,20,6,4,10,30.0,1.5,2.3,50.0,0.0,70.0,80.0
+mls_2026,Pablo Mastroeni,P. Mastroeni,USA,balanced,4-2-3-1,93,34,19,40,36.6,1.42,1.51,50.33,17.2,61.3,57.0
+mls_2026,Pascal Jansen,P. Jansen,Netherlands,balanced,4-2-3-1,95,36,25,34,37.9,1.45,1.38,53.92,22.1,58.9,51.6
+mls_2026,Pat Noonan,P. Noonan,USA,balanced,3-4-1-2,99,47,18,34,47.5,1.7,1.7,48.91,22.2,61.6,63.6
+mls_2026,Philippe Eullaffroy,P. Eullaffroy,France,balanced,4-2-3-1,83,17,23,43,20.5,1.11,1.83,48.24,14.5,54.2,53.0
 mls_2026,Phil Neville,P. Neville,England,balanced,4-2-3-1,52,16,14,22,30.8,1.33,1.63,49.06,15.4,59.6,55.8
-mls_2026,Raphael Wicky,R. Wicky,Switzerland,balanced,4-4-2,77,15,13,49,19.5,1.21,2.17,46.34,7.8,63.6,68.8
+mls_2026,Raphael Wicky,R. Wicky,Switzerland,balanced,4-4-2,82,18,14,50,22.0,1.28,2.13,46.34,8.5,64.6,69.5
 mls_2026,Rene Weiler,R. Weiler,Switzerland,balanced,4-4-2,68,12,23,33,17.6,1.01,1.87,42.29,14.7,60.3,57.4
-mls_2026,Robin Fraser,R. Fraser,USA,balanced,4-2-3-1,78,19,28,31,24.4,1.32,1.62,45.97,15.4,66.7,51.3
-mls_2026,Ryan Richter,R. Richter,USA,,,0,0,0,0,,,,,,,
-mls_2026,Ryan Richter,R. Richter,USA,attacking,4-4-2,28,15,6,7,53.6,2.21,1.29,47.9,25.0,67.9,67.9
-mls_2026,Tamarit,Tamarit,Spain,,,0,0,0,0,,,,,,,
+mls_2026,Robin Fraser,R. Fraser,USA,balanced,4-2-3-1,90,22,29,39,24.4,1.28,1.69,45.97,15.6,66.7,55.6
+mls_2026,Ryan Richter,R. Richter,USA,attacking,4-3-1-2,5,2,0,3,40.0,2.0,1.4,37.0,0.0,80.0,80.0
+mls_2026,Ryan Richter,R. Richter,USA,attacking,4-4-2,37,17,8,12,45.9,2.11,1.46,47.52,27.0,64.9,67.6
+mls_2026,Tamarit,Tamarit,Spain,attacking,4-3-3,4,3,0,1,75.0,2.25,1.25,,25.0,50.0,50.0
 mls_2026,Terry Boss,T. Boss,Puerto Rico,defensive,3-4-2-1,3,1,1,1,33.3,1.33,0.33,55.0,66.7,0.0,33.3
-mls_2026,Xavier Tamarit,X. Tamarit,Spain,balanced,4-2-3-1,22,10,5,7,45.5,1.59,1.41,46.12,22.7,72.7,68.2
-mls_2026,Yoann Damet,Y. Damet,France,balanced,3-4-3,78,28,18,32,35.9,1.55,1.6,50.19,16.7,64.1,65.4
+mls_2026,Xavier Tamarit,X. Tamarit,Spain,balanced,4-2-3-1,29,13,7,9,44.8,1.62,1.38,46.11,24.1,69.0,65.5
+mls_2026,Yoann Damet,Y. Damet,France,balanced,3-4-3,92,31,23,38,33.7,1.52,1.66,50.19,18.5,62.0,62.0

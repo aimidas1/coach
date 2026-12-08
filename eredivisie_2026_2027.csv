@@ -1,48 +1,49 @@
 ﻿league,name,short_name,country,tactical_profile,preferred_formation,matches_total,wins,draws,losses,win_pct,avg_goals_scored,avg_goals_conceded,avg_possession,clean_sheet_pct,btts_pct,over_25_pct
 eredivisie_2026_2027,Adrie Koster,A. Koster,Netherlands,defensive,5-3-2,6,0,0,6,0.0,0.83,2.83,52.0,0.0,66.7,66.7
-eredivisie_2026_2027,Alex Pastoor,A. Pastoor,Netherlands,balanced,4-2-3-1,17,5,5,7,29.4,1.12,1.59,29.25,17.6,52.9,47.1
-eredivisie_2026_2027,Anoush Dastgir,A. Dastgir,Afghanistan,balanced,4-2-3-1,52,17,10,25,32.7,1.38,1.63,45.18,23.1,50.0,61.5
-eredivisie_2026_2027,Anthony Correia,A. Correia,Netherlands,balanced,3-4-2-1,77,27,21,29,35.1,1.64,1.73,46.31,16.9,66.2,63.6
+eredivisie_2026_2027,Alex Pastoor,A. Pastoor,Netherlands,defensive,4-2-3-1,21,5,6,10,23.8,0.95,1.62,33.0,19.0,47.6,42.9
+eredivisie_2026_2027,Anoush Dastgir,A. Dastgir,Afghanistan,balanced,4-2-3-1,58,17,11,30,29.3,1.29,1.76,46.32,20.7,50.0,60.3
+eredivisie_2026_2027,Anthony Correia,A. Correia,Netherlands,balanced,3-4-2-1,75,26,21,28,34.7,1.67,1.76,46.04,16.0,68.0,65.3
 eredivisie_2026_2027,Anthony Correia,A. Correia,Netherlands,defensive,4-2-3-1,5,1,0,4,20.0,0.4,1.0,59.0,20.0,20.0,20.0
-eredivisie_2026_2027,Bart Schreuder,B. Schreuder,Netherlands,balanced,3-1-4-2,26,10,7,9,38.5,1.54,1.5,48.89,26.9,61.5,53.8
-eredivisie_2026_2027,Carl Hoefkens,C. Hoefkens,Belgium,balanced,4-2-3-1,34,6,11,17,17.6,1.03,1.71,49.0,17.6,47.1,50.0
-eredivisie_2026_2027,Casper Goedkoop,C. Goedkoop,,balanced,4-2-3-1,10,2,2,6,20.0,1.0,2.1,48.67,20.0,60.0,80.0
-eredivisie_2026_2027,Danny Buijs,D. Buijs,Netherlands,balanced,4-2-3-1,85,30,19,36,35.3,1.32,1.71,41.79,17.6,65.9,60.0
+eredivisie_2026_2027,Bart Schreuder,B. Schreuder,Netherlands,balanced,4-2-3-1,27,10,8,9,37.0,1.56,1.52,49.26,25.9,63.0,55.6
+eredivisie_2026_2027,Carl Hoefkens,C. Hoefkens,Belgium,balanced,4-2-3-1,35,6,11,18,17.1,1.0,1.69,49.54,17.1,45.7,48.6
+eredivisie_2026_2027,Casper Goedkoop,C. Goedkoop,,balanced,4-4-2,6,1,3,2,16.7,1.17,1.5,46.0,16.7,83.3,66.7
+eredivisie_2026_2027,Danny Buijs,D. Buijs,Netherlands,balanced,4-2-3-1,89,32,20,37,36.0,1.31,1.66,41.98,20.2,62.9,59.6
 eredivisie_2026_2027,Dennis van der Ree,D. v. d. Ree,Netherlands,balanced,4-2-3-1,19,6,8,5,31.6,1.58,1.42,43.5,10.5,68.4,42.1
-eredivisie_2026_2027,Dick Lukkien,D. Lukkien,Netherlands,balanced,4-2-3-1,76,26,16,34,34.2,1.43,1.61,50.38,22.4,57.9,56.6
-eredivisie_2026_2027,Dick Schreuder,D. Schreuder,Netherlands,attacking,3-4-2-1,95,35,26,34,36.8,1.85,1.61,55.8,15.8,69.5,69.5
+eredivisie_2026_2027,Dick Lukkien,D. Lukkien,Netherlands,balanced,4-2-3-1,85,29,18,38,34.1,1.41,1.62,50.51,22.4,57.6,57.6
+eredivisie_2026_2027,Dick Schreuder,D. Schreuder,Netherlands,attacking,3-4-2-1,100,38,26,36,38.0,1.84,1.56,55.98,18.0,67.0,69.0
 eredivisie_2026_2027,Ernest Faber,E. Faber,Netherlands,balanced,4-2-3-1,34,5,4,25,14.7,1.03,2.5,44.71,5.9,50.0,70.6
-eredivisie_2026_2027,Giovanni van Bronckhorst,G. v. Bronckhorst,Netherlands,attacking,4-3-3,67,37,13,17,55.2,2.22,1.46,54.09,25.4,62.7,67.2
-eredivisie_2026_2027,Henk Brugge,H. Brugge,Netherlands,balanced,3-4-2-1,24,7,6,11,29.2,1.54,1.75,47.38,16.7,62.5,66.7
+eredivisie_2026_2027,Giovanni van Bronckhorst,G. v. Bronckhorst,Netherlands,attacking,4-3-3,71,38,15,18,53.5,2.2,1.44,54.67,23.9,63.4,64.8
+eredivisie_2026_2027,Henk Brugge,H. Brugge,Netherlands,balanced,3-4-2-1,25,7,7,11,28.0,1.52,1.72,47.06,16.0,64.0,64.0
 eredivisie_2026_2027,Henry van der Vegt,H. v. d. Vegt,Netherlands,balanced,4-2-3-1,44,12,11,21,27.3,1.23,2.11,44.17,18.2,61.4,61.4
 eredivisie_2026_2027,Jeroen Rijsdijk,J. Rijsdijk,Netherlands,attacking,4-2-3-1,6,3,1,2,50.0,1.83,1.33,50.33,16.7,50.0,66.7
-eredivisie_2026_2027,Johan Plat,J. Plat,Netherlands,attacking,4-2-3-1,21,7,5,9,33.3,1.81,1.86,47.29,19.0,71.4,71.4
-eredivisie_2026_2027,Johan Plat,J. Plat,Netherlands,balanced,4-3-3,6,2,0,4,33.3,1.0,2.0,47.0,16.7,50.0,66.7
+eredivisie_2026_2027,Johan Plat,J. Plat,Netherlands,attacking,4-2-3-1,19,6,5,8,31.6,1.89,1.95,46.21,21.1,73.7,73.7
+eredivisie_2026_2027,Johan Plat,J. Plat,Netherlands,defensive,4-3-3,4,1,0,3,25.0,0.75,2.0,54.0,0.0,50.0,75.0
 eredivisie_2026_2027,John Stegeman,J. Stegeman,Netherlands,balanced,4-2-3-1,24,5,6,13,20.8,1.17,1.92,41.47,12.5,75.0,62.5
-eredivisie_2026_2027,John van den Brom,J. v. d. Brom,Netherlands,attacking,4-2-3-1,109,51,31,27,46.8,1.93,1.29,57.11,28.4,61.5,56.0
-eredivisie_2026_2027,Joseph Oosting,J. Oosting,Netherlands,attacking,4-2-3-1,52,22,14,16,42.3,2.19,1.73,53.2,23.1,61.5,71.2
-eredivisie_2026_2027,Jurgen Streppel,J. Streppel,Netherlands,balanced,4-2-3-1,27,8,6,13,29.6,1.44,1.7,36.83,22.2,48.1,51.9
+eredivisie_2026_2027,John van den Brom,J. v. d. Brom,Netherlands,attacking,4-2-3-1,114,52,33,29,45.6,1.92,1.32,57.14,27.2,63.2,57.0
+eredivisie_2026_2027,Joseph Oosting,J. Oosting,Netherlands,attacking,4-2-3-1,58,24,15,19,41.4,2.07,1.69,52.44,24.1,58.6,67.2
+eredivisie_2026_2027,Jurgen Streppel,J. Streppel,Netherlands,balanced,4-2-3-1,32,10,8,14,31.2,1.41,1.56,36.14,25.0,50.0,46.9
 eredivisie_2026_2027,Kevin Van Dessel,K. V. Dessel,Belgium,,,0,0,0,0,,,,,,,
-eredivisie_2026_2027,Leeroy Echteld,L. Echteld,Netherlands,attacking,4-2-3-1,120,59,28,33,49.2,1.92,1.33,54.76,28.3,59.2,63.3
+eredivisie_2026_2027,Leeroy Echteld,L. Echteld,Netherlands,attacking,4-2-3-1,125,62,29,34,49.6,1.89,1.3,54.66,30.4,57.6,62.4
 eredivisie_2026_2027,Levi Schwiebbe,L. Schwiebbe,Netherlands,attacking,4-1-3-2,6,5,1,0,83.3,3.5,0.67,50.33,50.0,50.0,83.3
-eredivisie_2026_2027,Marinus Dijkhuizen,M. Dijkhuizen,Netherlands,attacking,4-2-3-1,25,12,4,9,48.0,2.2,1.8,50.72,16.0,76.0,80.0
-eredivisie_2026_2027,Mark Otten,M. Otten,Netherlands,balanced,4-2-3-1,7,3,0,4,42.9,1.57,1.86,39.0,0.0,71.4,71.4
+eredivisie_2026_2027,Marinus Dijkhuizen,M. Dijkhuizen,Netherlands,attacking,4-2-3-1,26,13,4,9,50.0,2.23,1.81,50.21,15.4,76.9,80.8
+eredivisie_2026_2027,Mark Otten,M. Otten,Netherlands,balanced,4-2-3-1,12,5,1,6,41.7,1.25,1.67,43.75,8.3,58.3,58.3
 eredivisie_2026_2027,Maurice Steijn,M. Steijn,Netherlands,balanced,4-2-3-1,41,16,8,17,39.0,1.49,1.76,46.92,34.1,43.9,58.5
 eredivisie_2026_2027,Melvin Boel,M. Boel,Netherlands,balanced,4-2-3-1,42,10,15,17,23.8,1.43,1.6,49.21,23.8,57.1,61.9
-eredivisie_2026_2027,Michel,Michel,Spain,attacking,4-3-3,114,58,29,27,50.9,1.85,1.21,55.2,29.8,58.8,58.8
-eredivisie_2026_2027,Oscar Garcia,O. Garcia,Spain,attacking,4-3-3,106,50,26,30,47.2,1.72,1.32,50.22,32.1,53.8,58.5
-eredivisie_2026_2027,Paul Nuijten,P. Nuijten,Netherlands,balanced,4-2-3-1,26,7,5,14,26.9,1.35,2.23,51.35,19.2,57.7,69.2
-eredivisie_2026_2027,Peter Bosz,P. Bosz,Netherlands,attacking,4-2-3-1,109,69,17,23,63.3,2.7,1.42,58.95,20.2,74.3,80.7
-eredivisie_2026_2027,Rick Kruys,R. Kruys,Netherlands,balanced,4-2-3-1,89,29,21,39,32.6,1.29,1.57,49.3,13.5,61.8,56.2
+eredivisie_2026_2027,Menno van Dam,M. v. Dam,Netherlands,attacking,4-2-3-1,11,7,0,4,63.6,2.09,1.55,55.27,36.4,45.5,72.7
+eredivisie_2026_2027,Michel,Michel,Spain,attacking,4-3-3,123,65,29,29,52.8,1.86,1.16,55.3,31.7,56.9,58.5
+eredivisie_2026_2027,Oscar Garcia,O. Garcia,Spain,balanced,4-3-3,113,53,27,33,46.9,1.68,1.3,50.4,32.7,51.3,56.6
+eredivisie_2026_2027,Paul Nuijten,P. Nuijten,Netherlands,balanced,4-2-3-1,28,9,5,14,32.1,1.39,2.11,50.42,21.4,57.1,67.9
+eredivisie_2026_2027,Peter Bosz,P. Bosz,Netherlands,attacking,4-2-3-1,113,73,17,23,64.6,2.75,1.41,58.85,19.5,75.2,81.4
+eredivisie_2026_2027,Rick Kruys,R. Kruys,Netherlands,balanced,4-2-3-1,94,30,21,43,31.9,1.28,1.65,49.29,12.8,62.8,58.5
 eredivisie_2026_2027,Robin Peter,R. Peter,Germany,balanced,4-4-2,13,1,3,9,7.7,1.0,2.08,49.82,0.0,61.5,53.8
 eredivisie_2026_2027,Robin van Persie,R. v. Persie,Netherlands,attacking,4-2-3-1,44,22,8,14,50.0,1.93,1.48,52.3,25.0,61.4,61.4
-eredivisie_2026_2027,Robin Veldman,R. Veldman,Netherlands,balanced,4-2-3-1,84,35,19,30,41.7,1.69,1.7,52.04,16.7,61.9,66.7
-eredivisie_2026_2027,Robin Veldman,R. Veldman,Netherlands,attacking,4-2-1-3,4,3,1,0,75.0,4.25,2.5,56.0,0.0,100.0,100.0
-eredivisie_2026_2027,Rogier Meijer,R. Meijer,Netherlands,balanced,4-2-3-1,52,15,15,22,28.8,1.56,1.6,45.93,19.2,61.5,59.6
+eredivisie_2026_2027,Robin Veldman,R. Veldman,Netherlands,balanced,4-2-3-1,86,36,20,30,41.9,1.7,1.66,51.88,17.4,61.6,66.3
+eredivisie_2026_2027,Robin Veldman,R. Veldman,Netherlands,balanced,4-4-2,3,2,0,1,66.7,1.33,1.0,50.5,33.3,33.3,33.3
+eredivisie_2026_2027,Rogier Meijer,R. Meijer,Netherlands,balanced,4-2-3-1,57,16,18,23,28.1,1.49,1.56,45.12,19.3,61.4,57.9
 eredivisie_2026_2027,Ron Jans,R. Jans,Netherlands,balanced,4-2-3-1,50,21,11,18,42.0,1.56,1.28,46.11,22.0,60.0,50.0
-eredivisie_2026_2027,Ruben den Uil,R. d. Uil,Netherlands,balanced,4-3-3,53,20,10,23,37.7,1.53,1.77,46.12,18.9,62.3,67.9
-eredivisie_2026_2027,Sander Duits,S. Duits,Netherlands,balanced,4-2-3-1,53,10,21,22,18.9,1.38,1.74,51.92,13.2,66.0,54.7
-eredivisie_2026_2027,Sander Duits,S. Duits,Netherlands,attacking,4-3-1-2,5,2,1,2,40.0,2.2,1.2,,20.0,60.0,60.0
-eredivisie_2026_2027,Thomas Duivenvoorden,T. Duivenvoorden,Netherlands,balanced,4-2-3-1,25,9,4,12,36.0,1.48,2.2,55.11,16.0,76.0,76.0
+eredivisie_2026_2027,Ruben den Uil,R. d. Uil,Netherlands,balanced,4-3-3,54,21,10,23,38.9,1.57,1.76,46.12,18.5,63.0,68.5
+eredivisie_2026_2027,Sander Duits,S. Duits,Netherlands,balanced,4-2-3-1,36,5,11,20,13.9,1.22,2.08,51.29,8.3,63.9,58.3
+eredivisie_2026_2027,Sander Duits,S. Duits,Netherlands,attacking,4-3-1-2,7,2,3,2,28.6,2.0,1.29,47.5,14.3,71.4,57.1
+eredivisie_2026_2027,Thomas Duivenvoorden,T. Duivenvoorden,Netherlands,balanced,4-2-3-1,26,9,4,13,34.6,1.46,2.23,55.53,15.4,76.9,76.9
 eredivisie_2026_2027,Ulrich Landvreugd,U. Landvreugd,Netherlands,,,0,0,0,0,,,,,,,
-eredivisie_2026_2027,Vincent Heilmann,V. Heilmann,Netherlands,attacking,4-2-3-1,50,23,12,15,46.0,1.94,1.72,54.82,18.0,68.0,66.0
+eredivisie_2026_2027,Vincent Heilmann,V. Heilmann,Netherlands,attacking,4-2-3-1,54,24,14,16,44.4,1.96,1.67,55.22,20.4,66.7,64.8
