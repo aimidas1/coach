@@ -1,37 +1,37 @@
 ﻿league,name,short_name,country,tactical_profile,preferred_formation,matches_total,wins,draws,losses,win_pct,avg_goals_scored,avg_goals_conceded,avg_possession,clean_sheet_pct,btts_pct,over_25_pct
-italia_serie_a_2026_2027,Alberto Aquilani,A. Aquilani,Italy,attacking,4-3-3,33,16,6,11,48.5,1.76,1.48,47.57,30.3,57.6,54.5
-italia_serie_a_2026_2027,Alberto Gilardino,A. Gilardino,Italy,balanced,4-2-3-1,55,10,19,26,18.2,1.02,1.53,42.27,21.8,54.5,50.9
+italia_serie_a_2026_2027,Alberto Aquilani,A. Aquilani,Italy,attacking,4-3-3,33,16,6,11,48.5,1.76,1.48,50.12,30.3,57.6,54.5
+italia_serie_a_2026_2027,Alberto Gilardino,A. Gilardino,Italy,balanced,4-2-3-1,61,12,23,26,19.7,1.05,1.43,44.48,24.6,54.1,47.5
 italia_serie_a_2026_2027,Antonio Conte,A. Conte,Italy,balanced,3-4-2-1,48,25,11,12,52.1,1.44,1.1,57.5,35.4,50.0,47.9
 italia_serie_a_2026_2027,Carlos Cuesta,C. Cuesta,Spain,defensive,3-5-2,45,12,14,19,26.7,0.78,1.27,43.51,28.9,44.4,33.3
-italia_serie_a_2026_2027,Cesc Fàbregas,C. Fàbregas,Spain,balanced,4-2-3-1,108,50,29,29,46.3,1.63,1.06,60.97,32.4,52.8,46.3
-italia_serie_a_2026_2027,Cristian Chivu,C. Chivu,Romania,attacking,3-5-2,136,90,25,21,66.2,2.12,1.01,57.71,44.9,47.8,56.6
-italia_serie_a_2026_2027,Daniele De Rossi,D. De Rossi,Italy,balanced,3-4-2-1,104,32,28,44,30.8,1.08,1.4,47.46,26.0,49.0,47.1
-italia_serie_a_2026_2027,Davide Nicola,D. Nicola,Italy,balanced,3-5-2,81,32,22,27,39.5,1.43,1.2,58.64,29.6,49.4,50.6
+italia_serie_a_2026_2027,Cesc Fàbregas,C. Fàbregas,Spain,balanced,4-2-3-1,115,53,33,29,46.1,1.63,1.04,58.89,32.2,53.9,46.1
+italia_serie_a_2026_2027,Cristian Chivu,C. Chivu,Romania,attacking,3-5-2,145,93,29,23,64.1,2.11,1.03,57.23,43.4,49.0,57.2
+italia_serie_a_2026_2027,Daniele De Rossi,D. De Rossi,Italy,balanced,3-4-2-1,112,35,30,47,31.2,1.1,1.39,46.62,25.9,48.2,47.3
+italia_serie_a_2026_2027,Davide Nicola,D. Nicola,Italy,balanced,3-5-2,91,38,24,29,41.8,1.43,1.16,51.51,30.8,50.5,51.6
 italia_serie_a_2026_2027,Domenico Tedesco,D. Tedesco,Italy,defensive,4-2-3-1,4,0,1,3,0.0,0.5,1.25,55.25,0.0,25.0,25.0
-italia_serie_a_2026_2027,Eusebio Di Francesco,E. D. Francesco,Italy,defensive,4-3-3,101,27,21,53,26.7,0.81,1.47,41.53,25.7,37.6,41.6
-italia_serie_a_2026_2027,Fabio Grosso,F. Grosso,Italy,balanced,4-3-3,57,23,8,26,40.4,1.3,1.42,46.89,21.1,50.9,64.9
-italia_serie_a_2026_2027,Fabio Pisacane,F. Pisacane,Italy,balanced,3-5-2,102,30,25,47,29.4,1.04,1.39,45.15,23.5,48.0,47.1
-italia_serie_a_2026_2027,Gennaro Gattuso,G. Gattuso,Italy,attacking,4-3-3,75,45,17,13,60.0,1.96,1.13,56.11,26.7,61.3,64.0
-italia_serie_a_2026_2027,Gian Piero Gasperini,G. P. Gasperini,Italy,attacking,3-4-2-1,125,66,26,33,52.8,1.74,1.06,55.94,38.4,48.8,48.8
-italia_serie_a_2026_2027,Giovanni Stroppa,G. Stroppa,Italy,balanced,3-5-2,19,5,4,10,26.3,1.53,1.84,61.76,21.1,57.9,63.2
-italia_serie_a_2026_2027,Ignazio Abate,I. Abate,Italy,balanced,3-5-2,63,21,18,24,33.3,1.29,1.16,51.73,27.0,49.2,34.9
-italia_serie_a_2026_2027,Ivan Jurić,I. Jurić,Croatia,balanced,3-4-2-1,106,36,24,46,34.0,1.3,1.46,49.49,25.5,52.8,54.7
-italia_serie_a_2026_2027,Kosta Runjaic,K. Runjaic,Germany,balanced,3-4-2-1,64,20,12,32,31.2,1.09,1.47,46.54,23.4,46.9,46.9
-italia_serie_a_2026_2027,Lorenzo Tonelli,L. Tonelli,Italy,balanced,4-2-3-1,3,0,3,0,0.0,1.33,1.33,44.0,0.0,100.0,33.3
-italia_serie_a_2026_2027,Lorenzo Tonelli,L. Tonelli,Italy,attacking,3-5-2,4,2,1,1,50.0,1.75,1.25,49.0,25.0,75.0,50.0
-italia_serie_a_2026_2027,Luciano Spalletti,L. Spalletti,Italy,balanced,4-2-3-1,128,64,41,23,50.0,1.61,0.98,55.18,43.0,44.5,43.0
-italia_serie_a_2026_2027,Marco Baroni,M. Baroni,Italy,balanced,4-2-3-1,63,20,15,28,31.7,1.29,1.54,53.61,22.2,52.4,55.6
+italia_serie_a_2026_2027,Eusebio Di Francesco,E. D. Francesco,Italy,defensive,4-3-3,108,28,24,56,25.9,0.81,1.44,42.92,25.9,37.0,39.8
+italia_serie_a_2026_2027,Fabio Grosso,F. Grosso,Italy,balanced,4-3-3,57,23,8,26,40.4,1.3,1.42,46.96,21.1,50.9,64.9
+italia_serie_a_2026_2027,Fabio Pisacane,F. Pisacane,Italy,balanced,3-5-2,110,31,29,50,28.2,1.05,1.44,44.65,23.6,49.1,48.2
+italia_serie_a_2026_2027,Gennaro Gattuso,G. Gattuso,Italy,attacking,4-3-3,83,50,20,13,60.2,1.92,1.1,54.82,27.7,61.4,61.4
+italia_serie_a_2026_2027,Gian Piero Gasperini,G. P. Gasperini,Italy,balanced,3-4-2-1,137,69,30,38,50.4,1.69,1.09,55.03,36.5,51.1,50.4
+italia_serie_a_2026_2027,Giovanni Stroppa,G. Stroppa,Italy,balanced,3-5-2,19,5,4,10,26.3,1.53,1.84,60.53,21.1,57.9,63.2
+italia_serie_a_2026_2027,Ignazio Abate,I. Abate,Italy,balanced,3-5-2,70,23,21,26,32.9,1.27,1.19,49.06,27.1,48.6,37.1
+italia_serie_a_2026_2027,Ivan Jurić,I. Jurić,Croatia,balanced,3-4-2-1,114,37,27,50,32.5,1.27,1.46,49.79,24.6,53.5,54.4
+italia_serie_a_2026_2027,Kosta Runjaic,K. Runjaic,Germany,balanced,3-4-2-1,64,20,12,32,31.2,1.09,1.47,46.8,23.4,46.9,46.9
+italia_serie_a_2026_2027,Lorenzo Tonelli,L. Tonelli,Italy,defensive,3-4-2-1,12,2,5,5,16.7,0.92,1.5,44.17,25.0,50.0,25.0
+italia_serie_a_2026_2027,Lorenzo Tonelli,L. Tonelli,Italy,attacking,3-5-2,3,2,1,0,66.7,2.33,1.0,47.67,0.0,100.0,66.7
+italia_serie_a_2026_2027,Luciano Spalletti,L. Spalletti,Italy,balanced,4-2-3-1,138,67,46,25,48.6,1.62,0.99,55.18,42.0,46.4,43.5
+italia_serie_a_2026_2027,Marco Baroni,M. Baroni,Italy,balanced,4-2-3-1,72,24,17,31,33.3,1.28,1.49,44.11,22.2,52.8,55.6
 italia_serie_a_2026_2027,Marco Giampaolo,M. Giampaolo,Italy,defensive,4-4-2,39,9,10,20,23.1,0.87,1.46,46.62,30.8,41.0,43.6
-italia_serie_a_2026_2027,Massimiliano Allegri,M. Allegri,Italy,balanced,4-3-3,105,55,27,23,52.4,1.52,0.96,52.29,41.0,46.7,46.7
-italia_serie_a_2026_2027,Massimiliano Alvini,M. Alvini,Italy,balanced,4-2-3-1,101,44,34,23,43.6,1.58,1.22,48.63,29.7,55.4,53.5
-italia_serie_a_2026_2027,Matteo Andreoletti,M. Andreoletti,Italy,balanced,3-5-2,94,18,33,43,19.1,1.04,1.54,46.98,16.0,58.5,48.9
-italia_serie_a_2026_2027,Maurizio Sarri,M. Sarri,Italy,balanced,4-2-3-1,120,54,32,34,45.0,1.64,1.16,50.09,35.0,46.7,50.0
+italia_serie_a_2026_2027,Massimiliano Allegri,M. Allegri,Italy,balanced,4-3-3,114,56,33,25,49.1,1.49,0.99,53.72,38.6,48.2,46.5
+italia_serie_a_2026_2027,Massimiliano Alvini,M. Alvini,Italy,balanced,4-2-3-1,109,47,37,25,43.1,1.55,1.22,47.61,31.2,53.2,53.2
+italia_serie_a_2026_2027,Matteo Andreoletti,M. Andreoletti,Italy,balanced,3-5-2,94,18,33,43,19.1,1.04,1.54,44.29,16.0,58.5,48.9
+italia_serie_a_2026_2027,Maurizio Sarri,M. Sarri,Italy,attacking,4-2-3-1,135,65,34,36,48.1,1.72,1.1,51.99,35.6,46.7,51.9
 italia_serie_a_2026_2027,Oscar Hiljemark,O. Hiljemark,Sweden,defensive,3-5-2,39,2,12,25,5.1,0.67,1.85,40.41,12.8,41.0,51.3
-italia_serie_a_2026_2027,Paolo Sammarco,P. Sammarco,Italy,defensive,3-5-2,135,32,48,55,23.7,0.98,1.33,43.78,25.2,51.1,42.2
-italia_serie_a_2026_2027,Paolo Vanoli,P. Vanoli,Italy,balanced,4-3-3,111,43,33,35,38.7,1.62,1.32,50.14,24.3,64.0,62.2
-italia_serie_a_2026_2027,Paolo Zanetti,P. Zanetti,Italy,balanced,3-4-2-1,41,16,9,16,39.0,1.24,1.37,48.1,29.3,51.2,48.8
-italia_serie_a_2026_2027,Raffaele Palladino,R. Palladino,Italy,balanced,3-4-2-1,121,52,38,31,43.0,1.42,1.16,52.21,33.1,52.9,47.9
-italia_serie_a_2026_2027,Roberto D'Aversa,R. D'Aversa,Italy,attacking,3-5-2,72,30,16,26,41.7,1.71,1.47,44.13,33.3,54.2,59.7
-italia_serie_a_2026_2027,Rúben Amorim,R. Amorim,Portugal,attacking,3-4-2-1,77,40,16,21,51.9,1.77,1.18,56.88,28.6,58.4,59.7
-italia_serie_a_2026_2027,Vincenzo Italiano,V. Italiano,Italy,balanced,4-1-4-1,136,67,31,38,49.3,1.63,1.18,56.65,28.7,56.6,51.5
-italia_serie_a_2026_2027,Vito di Bari,V. d. Bari,Italy,balanced,4-3-3,49,12,17,20,24.5,1.12,1.39,52.39,20.4,59.2,46.9
+italia_serie_a_2026_2027,Paolo Sammarco,P. Sammarco,Italy,balanced,3-5-2,138,34,49,55,24.6,1.01,1.34,46.53,25.4,51.4,42.8
+italia_serie_a_2026_2027,Paolo Vanoli,P. Vanoli,Italy,balanced,4-2-3-1,124,49,36,39,39.5,1.64,1.33,51.62,23.4,64.5,61.3
+italia_serie_a_2026_2027,Paolo Zanetti,P. Zanetti,Italy,balanced,3-4-2-1,49,18,12,19,36.7,1.22,1.33,46.23,28.6,53.1,44.9
+italia_serie_a_2026_2027,Raffaele Palladino,R. Palladino,Italy,balanced,3-4-2-1,129,54,42,33,41.9,1.41,1.16,54.23,33.3,52.7,47.3
+italia_serie_a_2026_2027,Roberto D'Aversa,R. D'Aversa,Italy,balanced,3-5-2,80,32,18,30,40.0,1.64,1.52,45.19,32.5,53.8,58.8
+italia_serie_a_2026_2027,Rúben Amorim,R. Amorim,Portugal,attacking,3-4-2-1,87,42,21,24,48.3,1.8,1.25,55.16,27.6,60.9,62.1
+italia_serie_a_2026_2027,Vincenzo Italiano,V. Italiano,Italy,balanced,4-1-4-1,144,70,33,41,48.6,1.63,1.22,56.18,27.8,57.6,52.8
+italia_serie_a_2026_2027,Vito di Bari,V. d. Bari,Italy,balanced,3-4-2-1,56,12,20,24,21.4,1.11,1.46,51.33,17.9,60.7,48.2

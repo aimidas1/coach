@@ -1,63 +1,63 @@
 ﻿league,name,short_name,country,tactical_profile,preferred_formation,matches_total,wins,draws,losses,win_pct,avg_goals_scored,avg_goals_conceded,avg_possession,clean_sheet_pct,btts_pct,over_25_pct
-brasileirao_serie_b_2026,Alberto Valentim,A. Valentim,Brazil,balanced,4-2-3-1,58,26,12,20,44.8,1.07,0.91,51.57,43.1,37.9,32.8
-brasileirao_serie_b_2026,Alexsandro de Souza,Alex,Brazil,balanced,4-2-3-1,83,26,25,32,31.3,1.24,1.33,45.39,19.3,59.0,49.4
-brasileirao_serie_b_2026,Allan Rodrigo Aal,A. R. Aal,Brazil,balanced,4-2-3-1,47,17,13,17,36.2,1.17,1.15,45.82,21.3,57.4,48.9
+brasileirao_serie_b_2026,Alberto Valentim,A. Valentim,Brazil,balanced,4-2-3-1,66,28,16,22,42.4,1.0,0.88,54.11,45.5,34.8,30.3
+brasileirao_serie_b_2026,Alexsandro de Souza,Alex,Brazil,balanced,4-2-3-1,83,26,25,32,31.3,1.24,1.33,47.65,19.3,59.0,49.4
+brasileirao_serie_b_2026,Allan Rodrigo Aal,A. R. Aal,Brazil,balanced,4-2-3-1,47,17,13,17,36.2,1.17,1.15,46.17,21.3,57.4,48.9
 brasileirao_serie_b_2026,Anderson Silva,A. Silva,Brazil,defensive,3-4-3,3,0,1,2,0.0,0.33,1.33,48.67,0.0,33.3,0.0
-brasileirao_serie_b_2026,Bruno Pivetti,B. Pivetti,Brazil,balanced,4-2-3-1,13,4,2,7,30.8,1.08,1.46,48.0,30.8,38.5,53.8
-brasileirao_serie_b_2026,Cauan,Cauan,Brazil,balanced,4-2-3-1,17,4,4,9,23.5,1.06,1.41,48.88,35.3,47.1,47.1
-brasileirao_serie_b_2026,Cláudio Tencati,C. Tencati,Brazil,balanced,4-2-3-1,107,35,29,43,32.7,1.04,1.26,47.98,27.1,46.7,37.4
-brasileirao_serie_b_2026,Cuca,Cuca,Brazil,balanced,4-2-3-1,128,50,40,38,39.1,1.36,1.16,51.73,34.4,51.6,48.4
-brasileirao_serie_b_2026,Daniel Paulista,D. Paulista,Brazil,balanced,4-2-3-1,77,33,15,29,42.9,1.26,1.21,50.88,28.6,49.4,46.8
-brasileirao_serie_b_2026,Douglas Gonzaga Leite,D. G. Leite,Brazil,defensive,4-2-3-1,19,4,3,12,21.1,0.95,1.58,52.56,10.5,47.4,52.6
+brasileirao_serie_b_2026,Bruno Pivetti,B. Pivetti,Brazil,balanced,4-2-3-1,13,4,2,7,30.8,1.08,1.46,48.36,30.8,38.5,53.8
+brasileirao_serie_b_2026,Cauan,Cauan,Brazil,balanced,4-2-3-1,20,6,5,9,30.0,1.15,1.3,48.78,40.0,45.0,45.0
+brasileirao_serie_b_2026,Cláudio Tencati,C. Tencati,Brazil,defensive,4-2-3-1,116,35,34,47,30.2,0.98,1.26,47.18,27.6,45.7,36.2
+brasileirao_serie_b_2026,Cuca,Cuca,Brazil,balanced,4-2-3-1,135,55,40,40,40.7,1.4,1.13,52.11,34.8,51.1,48.9
+brasileirao_serie_b_2026,Daniel Paulista,D. Paulista,Brazil,balanced,4-2-3-1,87,37,18,32,42.5,1.26,1.18,50.34,28.7,49.4,47.1
+brasileirao_serie_b_2026,Douglas Gonzaga Leite,D. G. Leite,Brazil,defensive,4-2-3-1,19,4,3,12,21.1,0.95,1.58,52.37,10.5,47.4,52.6
 brasileirao_serie_b_2026,Edson Boaro,E. Boaro,Brazil,,,0,0,0,0,,,,,,,
-brasileirao_serie_b_2026,Eduardo Baptista,E. Baptista,Brazil,balanced,3-4-2-1,112,50,30,32,44.6,1.26,1.0,49.73,38.4,49.1,37.5
+brasileirao_serie_b_2026,Eduardo Baptista,E. Baptista,Brazil,balanced,3-4-2-1,119,54,31,34,45.4,1.26,1.0,52.15,37.0,50.4,38.7
 brasileirao_serie_b_2026,Eduardo Barroca,E. Barroca,Brazil,balanced,4-3-3,18,5,6,7,27.8,1.44,1.72,52.89,16.7,61.1,61.1
-brasileirao_serie_b_2026,Eduardo Barros,E. Barros,Brazil,defensive,3-4-2-1,111,30,40,41,27.0,0.96,1.06,50.06,30.6,45.0,34.2
+brasileirao_serie_b_2026,Eduardo Barros,E. Barros,Brazil,defensive,3-4-2-1,121,33,42,46,27.3,0.94,1.08,47.71,30.6,43.0,33.9
 brasileirao_serie_b_2026,Eduardo Souza,E. Souza,Brazil,balanced,4-2-3-1,16,4,8,4,25.0,1.0,1.0,45.75,25.0,62.5,37.5
-brasileirao_serie_b_2026,Enderson Moreira,E. Moreira,Brazil,defensive,4-2-3-1,114,55,35,24,48.2,1.38,0.78,47.83,39.5,44.7,38.6
-brasileirao_serie_b_2026,Fábio Matias,F. Matias,Brazil,balanced,4-1-4-1,118,41,29,48,34.7,1.17,1.21,50.51,26.3,49.2,41.5
-brasileirao_serie_b_2026,Fernando Seabra,F. Seabra,Brazil,balanced,4-2-3-1,71,29,21,21,40.8,1.08,1.03,43.49,39.4,38.0,36.6
+brasileirao_serie_b_2026,Enderson Moreira,E. Moreira,Brazil,balanced,4-2-3-1,121,58,36,27,47.9,1.36,0.81,47.1,38.8,44.6,39.7
+brasileirao_serie_b_2026,Fábio Matias,F. Matias,Brazil,balanced,4-1-4-1,126,45,31,50,35.7,1.17,1.18,52.14,28.6,48.4,41.3
+brasileirao_serie_b_2026,Fernando Seabra,F. Seabra,Brazil,balanced,4-2-3-1,71,29,21,21,40.8,1.08,1.03,46.92,39.4,38.0,36.6
 brasileirao_serie_b_2026,Gilmar Dal Pozzo,G. D. Pozzo,Brazil,balanced,4-2-3-1,11,3,4,4,27.3,1.45,1.36,55.36,18.2,72.7,63.6
-brasileirao_serie_b_2026,Gilson Kleina,G. Kleina,Brazil,defensive,4-3-3,49,11,7,31,22.4,0.82,1.69,35.0,18.4,38.8,36.7
-brasileirao_serie_b_2026,Guila Bossle,G. Bossle,Brazil,defensive,4-2-3-1,4,1,1,2,25.0,0.5,1.75,54.0,25.0,25.0,25.0
-brasileirao_serie_b_2026,Guilherme Dalzotto Bossle,G. D. Bossle,Brazil,balanced,4-2-3-1,34,12,8,14,35.3,1.21,1.24,42.5,26.5,55.9,47.1
-brasileirao_serie_b_2026,Guto Ferreira,G. Ferreira,Brazil,balanced,4-2-3-1,116,45,34,37,38.8,1.18,1.16,49.47,32.8,42.2,37.1
+brasileirao_serie_b_2026,Gilson Kleina,G. Kleina,Brazil,defensive,4-3-3,56,12,10,34,21.4,0.82,1.64,43.25,19.6,39.3,37.5
+brasileirao_serie_b_2026,Guila Bossle,G. Bossle,Brazil,balanced,4-2-3-1,4,2,1,1,50.0,1.25,1.25,46.75,50.0,25.0,50.0
+brasileirao_serie_b_2026,Guilherme Dalzotto Bossle,G. D. Bossle,Brazil,balanced,4-2-3-1,42,14,10,18,33.3,1.05,1.14,49.8,28.6,47.6,38.1
+brasileirao_serie_b_2026,Guto Ferreira,G. Ferreira,Brazil,balanced,4-2-3-1,123,48,35,40,39.0,1.18,1.17,48.73,32.5,42.3,37.4
 brasileirao_serie_b_2026,Helio Dos Anjos,H. D. Anjos,Brazil,balanced,4-2-3-1,29,10,8,11,34.5,1.21,1.24,58.03,27.6,44.8,41.4
-brasileirao_serie_b_2026,Higo Magalhães Batista,H. M. Batista,Brazil,defensive,4-4-2,24,8,4,12,33.3,0.67,0.96,,33.3,25.0,25.0
+brasileirao_serie_b_2026,Higo Magalhães Batista,H. M. Batista,Brazil,defensive,4-4-2,25,8,5,12,32.0,0.64,0.92,46.05,36.0,24.0,24.0
 brasileirao_serie_b_2026,Hugo Emanuel Barros Chacon,H. E. B. Chacon,Brazil,balanced,4-1-4-1,6,2,1,3,33.3,1.17,2.0,48.0,16.7,66.7,83.3
-brasileirao_serie_b_2026,Juan Pablo Vojvoda,J. P. Vojvoda,Argentina,balanced,4-2-3-1,94,45,22,27,47.9,1.27,1.04,55.02,39.4,46.8,44.7
-brasileirao_serie_b_2026,Júnior Rocha,J. Rocha,Brazil,balanced,4-1-4-1,16,1,4,11,6.2,1.0,1.69,50.45,6.2,62.5,56.2
-brasileirao_serie_b_2026,Léo Condé,L. Condé,Brazil,balanced,4-2-3-1,43,13,12,18,30.2,1.35,1.49,44.59,11.6,65.1,53.5
-brasileirao_serie_b_2026,Luizinho Lopes,L. Lopes,Brazil,balanced,4-2-3-1,59,20,20,19,33.9,1.17,1.27,51.26,30.5,55.9,55.9
+brasileirao_serie_b_2026,Juan Pablo Vojvoda,J. P. Vojvoda,Argentina,balanced,4-2-3-1,105,48,29,28,45.7,1.29,1.08,50.14,37.1,50.5,44.8
+brasileirao_serie_b_2026,Júnior Rocha,J. Rocha,Brazil,balanced,4-1-4-1,16,1,4,11,6.2,1.0,1.69,49.44,6.2,62.5,56.2
+brasileirao_serie_b_2026,Léo Condé,L. Condé,Brazil,balanced,4-2-3-1,43,13,12,18,30.2,1.35,1.49,44.65,11.6,65.1,53.5
+brasileirao_serie_b_2026,Luizinho Lopes,L. Lopes,Brazil,balanced,4-2-3-1,59,20,20,19,33.9,1.17,1.27,51.9,30.5,55.9,55.9
 brasileirao_serie_b_2026,Márcio Goiano,M. Goiano,Brazil,defensive,4-2-3-1,53,8,18,27,15.1,0.87,1.62,48.53,22.6,50.9,47.2
-brasileirao_serie_b_2026,Márcio Zanardi,M. Zanardi,Brazil,defensive,3-4-2-1,13,1,3,9,7.7,0.92,2.08,40.91,0.0,53.8,38.5
-brasileirao_serie_b_2026,Marcos Vicente Dos Santos,M. V. D. Santos,,defensive,4-4-2,13,3,6,4,23.1,0.85,0.77,,38.5,38.5,23.1
-brasileirao_serie_b_2026,Marcos Vicente Santos,M. V. Santos,,balanced,4-4-2,32,13,9,10,40.6,1.06,0.84,52.0,43.8,34.4,34.4
-brasileirao_serie_b_2026,Mariano Soso,M. Soso,Argentina,balanced,4-2-3-1,47,21,14,12,44.7,1.43,1.02,52.79,29.8,61.7,46.8
-brasileirao_serie_b_2026,Mário Jorge,Mário Jorge,Brazil,defensive,4-2-3-1,41,9,14,18,22.0,0.73,1.1,52.43,31.7,34.1,29.3
-brasileirao_serie_b_2026,Marquinhos Santos,M. Santos,Brazil,,,0,0,0,0,,,,,,,
-brasileirao_serie_b_2026,Matheus Costa,M. Costa,Brazil,defensive,4-4-2,33,7,10,16,21.2,0.91,1.33,,27.3,42.4,39.4
-brasileirao_serie_b_2026,Mauricio Barbieri,M. Barbieri,Brazil,balanced,3-4-3,124,45,33,46,36.3,1.23,1.31,46.45,31.5,48.4,47.6
-brasileirao_serie_b_2026,Mazola Júnior,M. Júnior,Brazil,balanced,4-2-3-1,88,26,23,39,29.5,1.11,1.36,47.6,18.2,52.3,40.9
-brasileirao_serie_b_2026,Moacir Júnior,M. Júnior,Brazil,balanced,4-2-3-1,53,19,13,21,35.8,1.04,0.96,45.71,30.2,37.7,35.8
-brasileirao_serie_b_2026,Mozart,Mozart,Brazil,balanced,5-4-1,15,6,2,7,40.0,1.13,1.27,54.0,13.3,53.3,46.7
-brasileirao_serie_b_2026,Mozart Santos,M. Santos,Brazil,balanced,4-2-3-1,132,51,36,45,38.6,1.08,0.98,47.34,32.6,43.9,36.4
+brasileirao_serie_b_2026,Márcio Zanardi,M. Zanardi,Brazil,balanced,3-4-2-1,14,1,3,10,7.1,1.0,2.14,40.83,0.0,57.1,42.9
+brasileirao_serie_b_2026,Marcos Vicente Dos Santos,M. V. D. Santos,,defensive,4-4-2,20,7,7,6,35.0,0.9,0.75,49.28,40.0,35.0,25.0
+brasileirao_serie_b_2026,Marcos Vicente Santos,M. V. Santos,,balanced,4-4-2,32,13,9,10,40.6,1.06,0.84,48.59,43.8,34.4,34.4
+brasileirao_serie_b_2026,Mariano Soso,M. Soso,Argentina,balanced,4-2-3-1,56,26,14,16,46.4,1.41,1.05,53.94,30.4,57.1,46.4
+brasileirao_serie_b_2026,Mário Jorge,Mário Jorge,Brazil,defensive,4-2-3-1,41,9,14,18,22.0,0.73,1.1,53.67,31.7,34.1,29.3
+brasileirao_serie_b_2026,Marquinhos Santos,M. Santos,Brazil,defensive,4-1-4-1,5,1,1,3,20.0,0.8,1.6,55.75,20.0,40.0,20.0
+brasileirao_serie_b_2026,Matheus Costa,M. Costa,Brazil,defensive,4-4-2,35,7,10,18,20.0,0.86,1.31,48.88,28.6,40.0,40.0
+brasileirao_serie_b_2026,Mauricio Barbieri,M. Barbieri,Brazil,balanced,3-4-3,128,46,35,47,35.9,1.23,1.32,46.27,31.2,49.2,46.9
+brasileirao_serie_b_2026,Mazola Júnior,M. Júnior,Brazil,balanced,4-2-3-1,102,28,28,46,27.5,1.05,1.36,48.23,19.6,51.0,38.2
+brasileirao_serie_b_2026,Moacir Júnior,M. Júnior,Brazil,balanced,4-2-3-1,60,23,16,21,38.3,1.12,0.95,55.3,30.0,41.7,38.3
+brasileirao_serie_b_2026,Mozart,Mozart,Brazil,balanced,5-4-1,26,12,5,9,46.2,1.38,1.0,48.4,30.8,42.3,42.3
+brasileirao_serie_b_2026,Mozart Santos,M. Santos,Brazil,balanced,4-2-3-1,132,52,35,45,39.4,1.09,0.98,47.97,32.6,43.9,36.4
 brasileirao_serie_b_2026,Nei Silva,N. Silva,,defensive,3-4-2-1,3,1,1,1,33.3,0.67,0.67,48.67,66.7,0.0,0.0
-brasileirao_serie_b_2026,Odair Hellmann,O. Hellmann,Brazil,balanced,3-4-2-1,133,55,30,48,41.4,1.29,1.22,49.0,27.1,54.9,47.4
-brasileirao_serie_b_2026,Paulo Autuori,P. Autuori,Brazil,balanced,4-3-3,26,7,15,4,26.9,1.08,0.88,55.24,38.5,50.0,26.9
-brasileirao_serie_b_2026,Rafael Guanaes,R. Guanaes,Brazil,balanced,4-2-3-1,120,51,36,33,42.5,1.29,0.97,50.12,34.2,47.5,38.3
-brasileirao_serie_b_2026,Rafael Lacerda,R. Lacerda,Brazil,balanced,4-2-3-1,85,31,15,39,36.5,1.2,1.34,43.36,23.5,49.4,48.2
-brasileirao_serie_b_2026,Raul Cabral,R. Cabral,Brazil,defensive,4-3-1-2,3,2,0,1,66.7,0.67,0.33,43.0,66.7,0.0,0.0
+brasileirao_serie_b_2026,Odair Hellmann,O. Hellmann,Brazil,balanced,3-4-2-1,144,61,31,52,42.4,1.31,1.19,49.35,28.5,53.5,46.5
+brasileirao_serie_b_2026,Paulo Autuori,P. Autuori,Brazil,balanced,4-3-3,26,7,15,4,26.9,1.08,0.88,53.69,38.5,50.0,26.9
+brasileirao_serie_b_2026,Rafael Guanaes,R. Guanaes,Brazil,balanced,4-2-3-1,127,53,38,36,41.7,1.27,0.98,50.37,34.6,47.2,38.6
+brasileirao_serie_b_2026,Rafael Lacerda,R. Lacerda,Brazil,balanced,4-2-3-1,92,31,16,45,33.7,1.17,1.39,44.1,21.7,51.1,50.0
+brasileirao_serie_b_2026,Raul Cabral,R. Cabral,Brazil,defensive,4-3-3,11,3,1,7,27.3,0.73,1.64,45.11,27.3,27.3,36.4
 brasileirao_serie_b_2026,Renan Brito,R. Brito,Brazil,,,0,0,0,0,,,,,,,
 brasileirao_serie_b_2026,Renan Brito Soares,R. B. Soares,Brazil,defensive,4-3-3,4,4,0,0,100.0,1.25,0.0,49.33,100.0,0.0,0.0
-brasileirao_serie_b_2026,Ricardo Catalá,R. Catalá,Brazil,balanced,4-2-3-1,20,7,7,6,35.0,1.35,1.05,50.35,30.0,55.0,45.0
+brasileirao_serie_b_2026,Ricardo Catalá,R. Catalá,Brazil,balanced,4-2-3-1,29,12,8,9,41.4,1.28,1.03,48.64,34.5,48.3,41.4
 brasileirao_serie_b_2026,Ricardo Catala Salgado Junior,R. C. S. Junior,,attacking,4-3-3,5,3,1,1,60.0,1.8,1.0,45.67,40.0,60.0,60.0
-brasileirao_serie_b_2026,Rodrigo Santana,R. Santana,Brazil,defensive,4-4-2,83,23,23,37,27.7,0.9,1.25,46.78,27.7,45.8,38.6
-brasileirao_serie_b_2026,Rodrigo Vicenzi Casarin,R. V. Casarin,Brazil,balanced,4-4-2,4,2,1,1,50.0,1.0,1.0,39.0,25.0,50.0,25.0
-brasileirao_serie_b_2026,Rogério Corrêa,R. Corrêa,Brazil,balanced,4-1-4-1,38,8,16,14,21.1,1.13,1.37,49.25,21.1,68.4,57.9
+brasileirao_serie_b_2026,Rodrigo Santana,R. Santana,Brazil,defensive,4-4-2,92,25,25,42,27.2,0.88,1.25,48.53,28.3,44.6,38.0
+brasileirao_serie_b_2026,Rodrigo Vicenzi Casarin,R. V. Casarin,Brazil,balanced,4-4-2,4,2,1,1,50.0,1.0,1.0,37.75,25.0,50.0,25.0
+brasileirao_serie_b_2026,Rogério Corrêa,R. Corrêa,Brazil,balanced,4-1-4-1,38,8,16,14,21.1,1.13,1.37,49.32,21.1,68.4,57.9
 brasileirao_serie_b_2026,Rogério Micale,R. Micale,Brazil,balanced,4-1-4-1,33,7,7,19,21.2,1.21,1.45,47.48,21.2,51.5,60.6
-brasileirao_serie_b_2026,Roger Rodrigues da Silva,R. R. d. Silva,Brazil,defensive,4-2-3-1,95,30,31,34,31.6,0.97,1.14,54.33,33.7,44.2,36.8
-brasileirao_serie_b_2026,Roger Rodrigues Da Silva,R. R. D. Silva,Brazil,defensive,4-3-3,18,3,4,11,16.7,0.83,1.5,60.0,16.7,55.6,44.4
-brasileirao_serie_b_2026,Thiago Carpini,T. Carpini,Brazil,balanced,4-2-3-1,98,34,29,35,34.7,1.13,1.27,45.19,30.6,50.0,42.9
-brasileirao_serie_b_2026,Umberto Louzer,U. Louzer,Brazil,balanced,4-4-2,98,34,22,42,34.7,1.07,1.23,51.79,27.6,50.0,41.8
-brasileirao_serie_b_2026,Vinícius Bergantin,V. Bergantin,Brazil,balanced,4-2-3-1,51,16,13,22,31.4,1.04,1.18,47.14,27.5,47.1,39.2
+brasileirao_serie_b_2026,Roger Rodrigues da Silva,R. R. d. Silva,Brazil,defensive,4-2-3-1,93,28,31,34,30.1,0.97,1.16,51.99,32.3,45.2,37.6
+brasileirao_serie_b_2026,Roger Rodrigues Da Silva,R. R. D. Silva,Brazil,defensive,4-3-3,18,2,4,12,11.1,0.78,1.56,50.06,11.1,55.6,44.4
+brasileirao_serie_b_2026,Thiago Carpini,T. Carpini,Brazil,balanced,4-2-3-1,97,33,29,35,34.0,1.12,1.27,45.36,30.9,49.5,42.3
+brasileirao_serie_b_2026,Umberto Louzer,U. Louzer,Brazil,balanced,4-4-2,103,35,24,44,34.0,1.08,1.22,47.15,27.2,49.5,40.8
+brasileirao_serie_b_2026,Vinícius Bergantin,V. Bergantin,Brazil,balanced,4-2-3-1,58,18,16,24,31.0,1.03,1.16,46.68,29.3,46.6,39.7
